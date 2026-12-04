@@ -12,6 +12,7 @@
 
 ## ⚡ About Me
 
+- 💼 Backend developer at **YeCom Soft**, building features and making design decisions for [Rodin365](https://rodin365.com/)
 - 🐍 Backend developer focused on **Python & Django**
 - 🦀 Working with **Rust for systems programming**
 - ⚙️ Building **automation tools, CLI apps, and generators**
@@ -22,50 +23,27 @@
 
 ## 🚀 Featured Projects
 
-- 🔗 **[CodeArt](https://github.com/artart222/codeart)** — Developer tools & automation system  
-- 🔗 **[Website Generator](https://github.com/artart222/website-generator)** — Python static/dynamic site generator
+- 🔗 **[CodeArt](https://github.com/artart222/CodeArt)** ![Stars](https://img.shields.io/github/stars/artart222/CodeArt?style=flat&logo=github) — A full IDE built on Neovim, with 900+ stars, 13 contributors, and releases since 2021  
+- 🔗 **[Website Generator](https://github.com/artart222/website-generator)** — Python static site generator with Markdown, themes, plugins, and collections (it powers [artart.dev](https://artart.dev))  
+- 🔗 **[SpotiCloud](https://github.com/artart222/spoticloud)** — Chrome extension that exports and syncs likes and playlists between Spotify and SoundCloud, with no API key and no server
 
 ---
 
 ## 🧰 Tech Stack
 
-### 🧑‍💻 Languages
-![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Lua](https://img.shields.io/badge/lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-### 🌐 Backend & Frameworks
-![Django](https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Frappe](https://img.shields.io/badge/frappe-2490A3?style=for-the-badge&logo=frappe&logoColor=white)
-![REST API](https://img.shields.io/badge/api-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)
-![Celery](https://img.shields.io/badge/celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-
----
-
-### 🗄️ Databases
-![PostgreSQL](https://img.shields.io/badge/postgresql-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
----
-
-### ⚙️ DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 🛠️ Developer Tools
-![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)
-![Neovim](https://img.shields.io/badge/neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![CLI Tools](https://img.shields.io/badge/cli_tools-0f172a?style=for-the-badge&logo=terminal&logoColor=white)
-![Dotfiles](https://img.shields.io/badge/dotfiles-111111?style=for-the-badge&logo=linux&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/frappe-2490A3?style=for-the-badge&logo=frappe&logoColor=white" />
+<img src="https://img.shields.io/badge/celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/postgresql-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />
+</p>
 
 ---
 
@@ -90,11 +68,18 @@
 
 ---
 
+## ☕ Support My Work
+
+If my projects save you time, you can support them with a crypto donation (BTC, ETH, or USDT on TRC20). The addresses are listed [here](https://github.com/artart222/website-generator#-support-my-work). Thank you! 💜
+
+---
+
 ## 📫 Contact
 
+- 🔗 LinkedIn: https://www.linkedin.com/in/artin-mobasher-659b881aa/  
+- 🌐 Website: https://artart.dev  
 - 📧 Email: mobasherartin.icm@gmail.com  
 - 💬 Discord: https://discord.com/users/602794632258256896  
-- 🔗 LinkedIn: https://www.linkedin.com/in/artin-mobasher-659b881aa/  
 
 ---
 
