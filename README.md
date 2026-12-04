@@ -70,7 +70,15 @@
 
 ## ☕ Support My Work
 
-If my projects save you time, you can support them with a crypto donation (BTC, ETH, or USDT on TRC20). The addresses are listed [here](https://github.com/artart222/website-generator#-support-my-work). Thank you! 💜
+If my projects save you time, you can support them with a crypto donation. It's completely optional and greatly appreciated!
+
+| Cryptocurrency | Network | Address |
+|---|---|---|
+| **Bitcoin (BTC)** | Bitcoin | `bc1qvsxstkpxwwsvmfyu2qf5jtsycq8vzwmk5ppkph` |
+| **Ethereum (ETH)** | Ethereum Mainnet | `0x6EA724C78D52B1cA71966Bac7332F24FE3d62D39` |
+| **Tether (USDT)** | TRON (TRC20) | `TSf87iFL6tzMALAym24RGfTvt5n3Vd51zK` |
+
+> ⚠️ Make sure to pick the right network before sending, and only send USDT on TRON (TRC20). Crypto transactions can't be reversed.
 
 ---
 
