@@ -77,8 +77,9 @@ If my projects save you time, you can support them with a crypto donation. It's 
 | **Bitcoin (BTC)** | Bitcoin | `bc1qvsxstkpxwwsvmfyu2qf5jtsycq8vzwmk5ppkph` |
 | **Ethereum (ETH)** | Ethereum Mainnet | `0x6EA724C78D52B1cA71966Bac7332F24FE3d62D39` |
 | **Tether (USDT)** | TRON (TRC20) | `TSf87iFL6tzMALAym24RGfTvt5n3Vd51zK` |
+| **USDT (BEP-20 / BSC)** | BNB Smart Chain (BEP-20) | `0x6EA724C78D52B1cA71966Bac7332F24FE3d62D39` |
 
-> ⚠️ Make sure to pick the right network before sending, and only send USDT on TRON (TRC20). Crypto transactions can't be reversed.
+> ⚠️ Make sure to pick the right network before sending. Send USDT only on TRON (TRC20) or BEP-20 (BNB Smart Chain / BSC), matching the address you copy. Crypto transactions can't be reversed.
 
 ---
 
